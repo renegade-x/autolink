@@ -63,7 +63,7 @@ export default function BookingPage() {
 
             if (response.ok) {
                 // Success Animation or Redirect
-                navigate('/customer-bookings');
+                navigate('/bookings');
             } else {
                 const err = await response.json();
                 alert(`Booking failed: ${err.detail}`);
